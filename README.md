@@ -8,7 +8,6 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Navyashree04&style=flat-square&color=00e5ff&label=PROFILE+VIEWS" />
 <img src="https://img.shields.io/badge/Looking%20for-SDE%20%26%20AI%2FML%20Roles-orange?style=flat-square" />
 <img src="https://img.shields.io/badge/Location-Bengaluru%2C%20India-blue?style=flat-square" />
 
@@ -16,134 +15,48 @@
 
 ---
 
-## ᴀʙᴏᴜᴛ ᴍᴇ
+## About me
+Final-year BTech CSE (AI/ML) student at PES University, Bengaluru (2023–2027).
+I build backend services in Java/Spring Boot and ML systems in PyTorch.
+Research intern at RAPID Center, PES University (Jun 2025 – present).
+Looking for SDE / AI-ML internships (Jan–Jun 2027) and 2027 full-time roles.
 
-```yaml
-name:        Navyashree J
-education:   BTech CSE (AI/ML), PES University, Bengaluru (2023 – 2027)
-focus:       Backend systems · Full-stack web · Machine learning services
-research:    Research Intern @ RAPID Center, PES University (Jun 2025 – present)
-available:   SDE / AI/ML internship (Jan – Jun 2027) · 2027 full-time roles
-location:    Bengaluru, India
-```
-
----
-
-## ᴛᴇᴄʜ ᴀʀꜱᴇɴᴀʟ
-
-<div align="center">
-
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=java,py,js,html,css&theme=dark" />
-
-**Backend & Web**
-<br/>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,react,flask,fastapi&theme=dark" />
-
-**Data & Messaging**
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,redis,kafka&theme=dark" />
-
-**ML & DevOps**
-<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,docker,aws,git,github&theme=dark" />
-
-</div>
-
----
-
-## ᴘʀᴏᴊᴇᴄᴛ ᴍᴀᴛʀɪx
-
-| Project | What it is | Tech stack |
+## Featured projects
+| Project | What it does | Stack |
 |:--|:--|:--|
-| [**SecureLedger**](https://github.com/Navyashree04/Secureledger) | Core banking transaction API | Java · Spring Boot · PostgreSQL · JWT |
-| [**SecureLedger + TransactionWatch**](https://github.com/Navyashree04/Secureledger-transactionwatch) | Event-driven fraud alerting across 2 services | Spring Boot · Kafka · Redis · Docker |
-| [**FraudScope**](https://github.com/Navyashree04/Fraudscope) | Fraud-scoring ML microservice with explanations | Python · XGBoost · FastAPI · SHAP · Docker |
-| [**Quirky Quest**](https://github.com/Navyashree04/Quirky-Quest) | Gaming platform with live leaderboards | MongoDB · Express · React · Node.js · Socket.IO |
-| [**Brain Tumour MRI**](https://github.com/Navyashree04/BRAIN_TUMOR_CLASSIFICATION) | CNN–Transformer MRI classifier, 99.16% | PyTorch · timm · Grad-CAM |
-| [**Social Subtext Decoder**](https://github.com/Navyashree04/Social-Subtext-Decoder) | AI assistant for tone and implied meaning | React · Node.js · Express · Gemini |
+| [SecureLedger + TransactionWatch](https://github.com/Navyashree04/Secureledger-transactionwatch) | Banking API with locked, idempotent transfers publishing to Kafka; a fraud monitor applies velocity and large-amount rules over a Redis sliding window | Java, Spring Boot, Kafka, Redis, PostgreSQL, Docker |
+| [Brain Tumour MRI Classification](https://github.com/Navyashree04/BRAIN_TUMOR_CLASSIFICATION) | VGG16 + ViT-B/16 fusion, 99.16% test accuracy on 716 held-out scans, Grad-CAM; co-authored ICCIS 2026 paper | PyTorch, timm |
+| [FraudScope](https://github.com/Navyashree04/Fraudscope) | Fraud-scoring REST service with SHAP explanations per prediction | Python, XGBoost, FastAPI, SHAP, Docker |
+| [Quirky Quest](https://github.com/Navyashree04/Quirky-Quest) | Gaming platform with rotating refresh tokens and live Socket.IO leaderboards | MongoDB, Express, React, Node.js |
+| [Splitwise Pro](https://github.com/Navyashree04/Splitwise-Pro) | Expense splitter with integer-cent math, debt simplification and OCR + LLM receipt parsing | MERN, Tesseract |
+| [Social Subtext Decoder](https://github.com/Navyashree04/Social-Subtext-Decoder) | Hackathon GenAI app for decoding tone and rehearsing conversations with a voiced 3D avatar | React, Node.js, Gemini, Three.js |
 
-### [SECURELEDGER] ᴄᴏʀᴇ ʙᴀɴᴋɪɴɢ ᴀᴘɪ
-```diff
-$ ./mvnw spring-boot:run
-+ Atomic transfers with pessimistic locking
-+ Idempotency keys to block duplicate transfers
-+ JWT authentication + append-only audit trail
-+ Concurrent-transfer and end-to-end integration tests
-```
+## Research
+- **Brain tumour MRI classification with a CNN–Transformer hybrid**: co-author, ICCIS 2026 (BITS Pilani, Goa). [Paper](https://github.com/Navyashree04/BRAIN_TUMOR_CLASSIFICATION/blob/main/paper/ICCIS2026_paper.pdf) · [Notebook](https://github.com/Navyashree04/BRAIN_TUMOR_CLASSIFICATION/blob/main/notebooks/hybrid_vgg16_vit.ipynb)
+- **Continual pretraining of a graph foundation model under schema drift**: 5 Wikidata snapshots (2016–2026), 7 continual-learning methods on ULTRA. PyTorch Geometric.
 
-### [TRANSACTIONWATCH] ᴇᴠᴇɴᴛ-ᴅʀɪᴠᴇɴ ꜰʀᴀᴜᴅ ᴀʟᴇʀᴛɪɴɢ
-```diff
-$ docker compose up
-+ SecureLedger publishes an event every time money moves (Kafka)
-+ Velocity + large-amount fraud rules over a Redis sliding window
-+ Admin API to review raised alerts
-```
-
-### [FRAUDSCOPE] ᴍʟ ꜰʀᴀᴜᴅ ꜱᴄᴏʀɪɴɢ ꜱᴇʀᴠɪᴄᴇ
-```diff
-$ uvicorn app.main:app
-+ Offline training pipeline -> REST scoring API
-+ SHAP explanation returned with every prediction
-+ Class-imbalance-aware evaluation report + pytest suite
-```
-
-### [QUIRKY QUEST] ꜰᴜʟʟ-ꜱᴛᴀᴄᴋ ɢᴀᴍɪɴɢ ᴘʟᴀᴛꜰᴏʀᴍ
-```diff
-$ npm run dev
-+ JWT auth with rotating refresh tokens, rate limiting and zod validation
-+ Score submission + per-game and overall leaderboards pushed live over Socket.IO
-+ User profiles with stats; Jest test suite for auth and scores
-+ Rock Paper Scissors playable; 5 more games in progress on a shared GameShell
-```
-
----
-
-## ʀᴇꜱᴇᴀʀᴄʜ
-
-### [[BRAIN TUMOUR MRI]](https://github.com/Navyashree04/BRAIN_TUMOR_CLASSIFICATION) ᴄɴɴ–ᴛʀᴀɴꜱꜰᴏʀᴍᴇʀ ꜰᴜꜱɪᴏɴ · ʀᴀᴘɪᴅ ᴄᴇɴᴛᴇʀ
-```diff
-$ jupyter notebook "VGG16_ViT_Hybrid_BrainTumor(7153).ipynb"
-+ 4-class MRI classification on 7,153 scans (glioma, meningioma, pituitary, no tumour)
-+ VGG16 98.74% · ViT-B/16 99.16% · Hybrid VGG16+ViT 99.16% in 15 epochs vs 20
-+ Grad-CAM explainability on all three models
-+ Presented at the 8th conference at BITS Pilani, Goa
-```
-
-```diff
-
-+ Continual Pretraining of a Graph Foundation Model under Schema Drift
-  Benchmark of 5 Wikidata snapshots (2016–2026) · 7 continual-learning
-  methods compared on ULTRA · PyTorch + PyTorch Geometric
-```
-
----
-
-## ɢɪᴛʜᴜʙ ᴀɴᴀʟʏᴛɪᴄꜱ
+## Skills
+**Languages:** Java, Python, JavaScript, SQL<br/>
+**Backend:** Spring Boot, Spring Security, Node.js, Express, FastAPI, Flask<br/>
+**Data and messaging:** PostgreSQL, MongoDB, Redis, Kafka<br/>
+**ML:** PyTorch, scikit-learn, XGBoost, SHAP, timm<br/>
+**Tools:** Docker, Git, GitHub Actions, Maven, pytest, Jest
 
 <div align="center">
+<img src="https://skillicons.dev/icons?i=java,py,js,spring,nodejs,express,react,fastapi,flask,postgres,mongodb,redis,kafka,pytorch,sklearn,docker,git&theme=dark" />
+</div>
 
+---
+
+## GitHub stats
+
+<div align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Navyashree04&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Navyashree04&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Navyashree04&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Navyashree04&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
 </div>
 
 ---
 
-## ᴄᴏɴᴛʀɪʙᴜᴛɪᴏɴ ꜱɴᴀᴋᴇ
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Navyashree04/Navyashree04/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</div>
-
----
-
-## ʟᴇᴛ'ꜱ ᴄᴏɴɴᴇᴄᴛ
+## Let's connect
 
 <div align="center">
 
